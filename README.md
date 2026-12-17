@@ -1,20 +1,23 @@
 # Lokitha A. — Portfolio
 
-A responsive personal portfolio for **Lokitha A.**, a web developer based in Chennai. It includes a cinematic, mouse-scrubbed video hero, project previews, background, skills, and contact links.
+A responsive portfolio for Lokitha A., a web developer based in Chennai. It showcases selected projects, background, skills, and contact links. The homepage includes a cinematic video hero with mouse-controlled scrubbing.
 
 ## Projects
 
-- **Portfolio Website** — this portfolio. Update the project description and technology tags to match the implementation you want to present.
-- **CommerceIQ** — shopping experience preview. Add an accurate description of your contribution before publishing.
+- **Portfolio Website** — personal portfolio and project showcase.
+- **CommerceIQ** — AI shopping experience preview.
 - **ProjectMate** — project collaboration dashboard preview.
 
 ## Run locally
 
-No build step or package installation is required. Open `index.html` in a browser. The hero video and web fonts load from external URLs and need an internet connection.
+No build step or package installation is required. Open `index.html` in a browser. The hero video and fonts load from external URLs and require an internet connection.
 
-## Deploy
+## Deploy with GitHub Pages
 
-This is a static website. Publish the contents of this folder with GitHub Pages, Netlify, or another static host. For GitHub Pages, put these files at the repository root, then select **Settings → Pages → Deploy from a branch → main → /(root)**.
+1. Open the repository **Settings → Pages**.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Choose branch `main` and folder `/ (root)`, then save.
+4. After GitHub finishes publishing, the live URL appears in the Pages section.
 
 ## Contact
 
